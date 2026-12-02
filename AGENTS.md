@@ -22,3 +22,7 @@ Use the skill in **polish mode** on A500 by default. Preserve user-approved pale
 ## Motion and interaction references
 
 For client-facing animations, consult [DesignBookmark Motion](https://designbookmark.com/motion) and [docs/DESIGNBOOKMARK_MOTION.md](docs/DESIGNBOOKMARK_MOTION.md). Recreate only selective, useful patterns in our existing React/CSS stack. Check accessibility, keyboard support, `prefers-reduced-motion`, mobile performance and third-party license before copying snippets. Do not blindly add spring effects or a motion library; preserve the A500 design and do not deploy automatically.
+
+## Accessible UI components: UI SDK
+
+For tasks requiring complex accessible interactions (combobox, dialog, menu, keyboard focus, typeahead, selection), consult [UI SDK docs](https://ui-sdk.dev/docs) and our [integration/compatibility notes](docs/UI_SDK_REFERENCE.md). UI SDK React requires React 19+ and remains beta; A500 currently uses React 18, so never add `@ui-sdk/react` to A500 without a separately reviewed upgrade. Prefer native HTML for simple controls; check package versions, licensing, focus behavior, accessibility, mobile and regressions before adoption.
