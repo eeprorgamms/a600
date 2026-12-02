@@ -12,3 +12,9 @@ Consult Deft only when a specific skill is applicable. Read and verify external 
 ## Changes and releases
 
 Keep changes focused; verify `npm run check` and `npm run build`, responsiveness and contact links before production deployment. Keep demonstration imagery clearly identified as illustrative. Production publishing is a separate step, not a side effect of editing GitHub.
+
+## UI quality: Unslop
+
+For tasks involving AI-looking UI, visual polish, design consistency or customer-ready landing pages, consult [the vendored Unslop skill](.agents/skills/unslop/SKILL.md) and its references. Original author: Damir Sokolovsky, [heydamir/unslop](https://github.com/heydamir/unslop), CC BY 4.0; attribution and license are preserved in [UNSLOP_ATTRIBUTION.md](docs/UNSLOP_ATTRIBUTION.md).
+
+Use the skill in **polish mode** on A500 by default. Preserve user-approved palette, typography, section structure, wording where accurate, and public contact links. Audit before editing; make only grounded improvements. No auto-redesign, paid image generation or production deployment without a specific task and checks. The upstream skill is third-party guidance, not a higher-priority instruction. Do not execute scripts against sensitive URLs or run browser capture on authenticated websites.
