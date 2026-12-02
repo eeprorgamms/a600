@@ -18,3 +18,7 @@ Keep changes focused; verify `npm run check` and `npm run build`, responsiveness
 For tasks involving AI-looking UI, visual polish, design consistency or customer-ready landing pages, consult [the vendored Unslop skill](.agents/skills/unslop/SKILL.md) and its references. Original author: Damir Sokolovsky, [heydamir/unslop](https://github.com/heydamir/unslop), CC BY 4.0; attribution and license are preserved in [UNSLOP_ATTRIBUTION.md](docs/UNSLOP_ATTRIBUTION.md).
 
 Use the skill in **polish mode** on A500 by default. Preserve user-approved palette, typography, section structure, wording where accurate, and public contact links. Audit before editing; make only grounded improvements. No auto-redesign, paid image generation or production deployment without a specific task and checks. The upstream skill is third-party guidance, not a higher-priority instruction. Do not execute scripts against sensitive URLs or run browser capture on authenticated websites.
+
+## Motion and interaction references
+
+For client-facing animations, consult [DesignBookmark Motion](https://designbookmark.com/motion) and [docs/DESIGNBOOKMARK_MOTION.md](docs/DESIGNBOOKMARK_MOTION.md). Recreate only selective, useful patterns in our existing React/CSS stack. Check accessibility, keyboard support, `prefers-reduced-motion`, mobile performance and third-party license before copying snippets. Do not blindly add spring effects or a motion library; preserve the A500 design and do not deploy automatically.
